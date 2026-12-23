@@ -35,7 +35,7 @@ This project is a fun implementation of the classic Bat, Ball, Stump game. The p
 
 ## 🌐 Live Demo
 
-**[🏏 Play my game](YOUR_GITHUB_PAGES_LINK)**
+**[🏏 Play my game]( https://pragyajain-15.github.io/Bat-Ball-Stump-Game/)**
 
 ---
 
