@@ -1,4 +1,4 @@
-
+console.log("JavaScript file connected successfully!");
 let scoreStr = localStorage.getItem('Score');
       let score;
       resetScore(scoreStr);
